@@ -1,0 +1,27 @@
+Activity 9 – Graphs and Graph Traversals
+Written Answers
+
+1. Why must DFS track visited vertices?
+DFS must track visited vertices to avoid visiting the same vertex repeatedly and to prevent infinite loops when the graph contains cycles.
+
+2. What is the difference between recursive DFS and iterative DFS?
+Recursive DFS uses function calls to explore vertices. Iterative DFS uses a stack to explore vertices.
+
+3. What data structure is used in iterative DFS?
+A stack is used in iterative DFS.
+
+4. How does BFS explore a graph?
+BFS explores vertices level by level using a queue.
+
+5. Why should a vertex be marked as visited when it is enqueued in BFS?
+It prevents the same vertex from being added to the queue multiple times.
+
+Time and Space Complexity:
+- Recursive DFS: O(V + E) time.
+- Iterative DFS: O(V + E) time.
+- BFS: O(V + E) time.
+- Auxiliary space: O(V).
+
+Note:
+The code uses a sample graph with edges 0-1, 0-2, 1-3, 1-4, and 2-5.
+Check these connections against the graph in Part 1 if your instructor provided one.
