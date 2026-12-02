@@ -40,5 +40,5 @@ This sample program uses an undirected graph with six vertices and these edges:
 Important: Confirm that these edges match the graph required in Part 1 of your activity. The Part 1 diagram was not available when this sample was prepared.
 
 
-A screenshot of the actual program output should be taken after running the code and uploaded separately if required by your instructor.
+A screenshot of the actual program output should be taken after running the code and uploaded separately if required by instructor.
 
